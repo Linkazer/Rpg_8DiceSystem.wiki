@@ -8,10 +8,10 @@ La classe EntityComponent est une classe abstraite qui sert de base à chacun de
 
 # Liste des Composants
 
-* [Clicable](#Feature/Entity/EntityComponents/Clicable)
-* [Health](#Feature/Entity/EntityComponents/Health)
-* [Interactable](#Feature/Entity/EntityComponents/Interactable)
-* [Render](#Feature/Entity/EntityComponents/Render)
-* [SkillAbsorber](#Feature/Entity/EntityComponents/SkillAbsorber)
-* [StatHandler](#Feature/Entity/EntityComponents/StatHandler)
-* [StatusHandler](#Feature/Entity/EntityComponents/StatusHandler)
+* [Clicable](Feature-Entity-EntityComponents-Clicable)
+* [Health](Feature-Entity-EntityComponents-Health)
+* [Interactable](Feature-Entity-EntityComponents-Interactable)
+* [Render](Feature-Entity-EntityComponents-Render)
+* [SkillAbsorber](Feature-Entity-EntityComponents-SkillAbsorber)
+* [StatHandler](Feature-Entity-EntityComponents-StatHandler)
+* [StatusHandler](Feature-Entity-EntityComponents-StatusHandler)
